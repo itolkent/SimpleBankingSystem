@@ -30,14 +30,13 @@ class BankAccount {
         else {
             secondBalance.textContent = (`£ ${this.balance}`);
         }
-        // accountList.innerHTML = ""; // Clear previous entries
 
     }
     generateAccountNumbers() {
         if (accountNumber === "") {
             const numbers = new Set();
-            while (numbers.size < 9) {
-                const num = Math.floor(Math.random() * 100); // Range: 0–99
+            while (numbers.size < 9) { // 9 numbers 
+                const num = Math.floor(Math.random() * 100); // Generate random number range 0-99
                 numbers.add(num);
             }
             document.getElementById("output").textContent = Array.from(numbers).join(", ");
